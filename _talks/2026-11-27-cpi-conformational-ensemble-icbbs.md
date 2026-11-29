@@ -44,6 +44,10 @@ content_ko: |
 links:
   - label: Conference site
     url: https://www.icbbs2026.org/
+  - label: Program (PDF)
+    url: https://www.icbbs2026.org/main/filedownload.htm?type=link&uid=43
+  - label: Abstracts (PDF)
+    url: https://www.icbbs2026.org/main/filedownload.htm?type=link&uid=44
 ---
 
 ## Overview
