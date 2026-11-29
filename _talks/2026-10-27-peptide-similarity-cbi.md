@@ -1,7 +1,7 @@
 ---
 title: "Comparative Evaluation of Peptide Representations and Similarity Measures"
 date: 2026-10-27
-venue: "CBI Society Annual Meeting 2026 (Poster, P02-24)"
+venue: "CBI 2026 (Poster, P02-24)"
 presenter: Itsuki Maeda
 authors:
   - Itsuki Maeda

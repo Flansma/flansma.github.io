@@ -1,7 +1,7 @@
 ---
 title: "HELM-BERT: A Transformer for Medium-sized Peptide Property Prediction"
 date: 2025-10-29
-venue: "CBI Society Annual Meeting 2025 (Oral, O03-02)"
+venue: "CBI 2025 (Oral, O03-02)"
 presenter: Seungeon Lee
 authors:
   - Seungeon Lee

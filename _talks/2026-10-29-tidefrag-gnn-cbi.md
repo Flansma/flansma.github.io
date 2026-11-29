@@ -1,7 +1,7 @@
 ---
 title: "TideFrag-GNN: A Fragment-Graph Foundation Encoder for Medium-Sized Peptide Property Prediction"
 date: 2026-10-29
-venue: "CBI Society Annual Meeting 2026 (Oral, O09-06)"
+venue: "CBI 2026 (Oral, O09-06)"
 presenter: Seungeon Lee
 authors:
   - Seungeon Lee

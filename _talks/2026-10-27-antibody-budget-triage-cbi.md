@@ -1,7 +1,7 @@
 ---
 title: "Early-Run Confidence-Based Computational Budget Triage for Antibody-Antigen Complex Structure Prediction"
 date: 2026-10-27
-venue: "CBI Society Annual Meeting 2026 (Poster, P06-26)"
+venue: "CBI 2026 (Poster, P06-26)"
 presenter: Kyoka Iyanaga
 authors:
   - Kyoka Iyanaga
