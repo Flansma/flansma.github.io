@@ -34,6 +34,8 @@ links:
     url: https://cbi-society.org/taikai/taikai25/abstracts/Oral_ab/O03-02.html
   - label: PDF
     url: https://cbi-society.org/taikai/taikai25/abstracts/Orallist_2025.pdf
+  - label: Paper (JCIM)
+    url: https://doi.org/10.1021/acs.jcim.6c00451
 ---
 
 ## Overview

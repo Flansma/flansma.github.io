@@ -48,6 +48,8 @@ links:
     url: https://cbi-society.org/taikai/taikai26/abstracts/Oral_ab/O09-06.html
   - label: Abstracts (PDF)
     url: https://cbi-society.org/taikai/taikai26/2026proceedings/CBI2026_Abstracts_oral.pdf
+  - label: HELM-BERT paper (JCIM)
+    url: https://doi.org/10.1021/acs.jcim.6c00451
 ---
 
 ## Overview
