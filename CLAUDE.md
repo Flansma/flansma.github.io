@@ -34,6 +34,8 @@ To add a new content item, copy the matching scaffold from `_templates/` (exclud
 
 ## Cross-cutting conventions
 
+**`venue` is the display name; `conference_title` is the citable one.** For `_talks` and `_awards`, `venue:` holds the name people actually use for the event plus, for talks, the format and number — `CBI 2026 (Oral, O09-06)`, `ICBBS 2026 (Poster, 3-247)`. The formal name lives in `conference_title:`, and that is what machine-readable output cites: `_includes/citation_meta.html` resolves `conference_title | default: venue` for Google Scholar, and `_includes/jsonld/person.html` does the same when building each `Person.award[]` string. So shortening `venue` costs nothing in metadata — it only shortens the PRESENTATIONS / AWARDS line. The rule is not "always abbreviate": `第18回 CBI若手の会講演会` has no established short form, and inventing one would be worse than a long line. Events that are not conferences (the Yokawa Hospital invited talk) are outside the rule entirely. Awards used to have no `conference_title` field at all, which is why their `venue` carried the formal name — if you see an award whose `venue` reads like a citation, it predates this split.
+
 **Date semantics per collection.** The `date:` field (and YYYY-MM-DD filename prefix) is the chronological anchor used for sorting and Recent Works ordering. Each collection has a fixed convention:
 
 | Collection | `date:` means |

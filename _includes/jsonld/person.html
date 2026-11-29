@@ -33,7 +33,12 @@
     "sameAs": [{{ prof.alma_mater.ror | jsonify }}, {{ prof.alma_mater.wikidata | jsonify }}]
   },
   "knowsAbout": [{% for k in prof.knows_about %}{{ k | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]{% if awards.size > 0 %},
-  "award": [{% for a in awards %}{{ a.title | append: ' — ' | append: a.venue | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]{% endif %},
+  {%- comment -%}
+    The award string carries the formal event name, not the short display one:
+    `venue` is what the AWARDS section shows ("CBI 2026"), while conference_title
+    is the citable name. Awards mirror _talks here — same two fields, same split.
+  {%- endcomment -%}
+  "award": [{% for a in awards %}{% assign _award_venue = a.conference_title | default: a.venue %}{{ a.title | append: ' — ' | append: _award_venue | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]{% endif %},
   "sameAs": [{% for s in prof.social %}{{ s.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
 }
 </script>

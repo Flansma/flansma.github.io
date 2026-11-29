@@ -1,7 +1,8 @@
 ---
 title: "Excellent Lecture Award (優秀講演賞)"
 date: 2026-08-03
-venue: "第18回 CBI若手の会講演会 (CBI Wakate-no-Kai)"
+venue: "第18回 CBI若手の会講演会"
+conference_title: "第18回 CBI若手の会講演会 (CBI Wakate-no-Kai)"
 type: award
 links:
   - label: Award announcement
